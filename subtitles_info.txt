@@ -1,0 +1,26 @@
+# Subtitles for [Toonworld4all] Dragon Ball Super Ep.126 BD 1080p x265 10bit Multi Audio ESubs
+
+Language: eng
+Title: Songs & Signs (Dub)
+Format: ass (ass)
+URL: https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/a9a6bc015bceb1be_eng_0.ass
+Filename: a9a6bc015bceb1be_eng_0.ass
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: Closed Captions (Dub)
+Format: ass (ass)
+URL: https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/022e9f019705a613_eng_1.ass
+Filename: 022e9f019705a613_eng_1.ass
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: Crunchyroll Subs (RH)
+Format: ass (ass)
+URL: https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/d55e949b3adeacb0_eng_2.ass
+Filename: d55e949b3adeacb0_eng_2.ass
+
+--------------------------------------------------------------------------------
+
